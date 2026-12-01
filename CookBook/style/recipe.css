@@ -63,3 +63,56 @@ span.ordinal {
 tr.title-block {
     text-align: center
 }
+
+.ingredients-header {
+    display: flex;
+    align-items: baseline;
+    gap: 1em;
+    flex-wrap: wrap;
+}
+
+.ingredients-header h3 {
+    margin-bottom: 0;
+}
+
+.scale-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    font-size: 0.85em;
+}
+
+.scale-label {
+    font-weight: bold;
+    color: #444444;
+    margin-right: 0.15em;
+}
+
+.scale-btn {
+    font-family: inherit;
+    font-size: 0.95em;
+    padding: 0.15em 0.6em;
+    border: 1px solid #888888;
+    border-radius: 4px;
+    background-color: #f4f4f4;
+    color: #222222;
+    cursor: pointer;
+}
+
+.scale-btn:hover {
+    background-color: #e6ecff;
+    border-color: #0000FF;
+}
+
+.scale-btn.active {
+    background-color: #0000FF;
+    border-color: #0000FF;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+@media print {
+    .scale-controls {
+        display: none;
+    }
+}

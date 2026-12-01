@@ -3,7 +3,7 @@ import urllib.parse
 import datetime
 
 # Config
-root_dir = r"C:\Users\Q'warx\code\ID-Rocketeer.github.io\CookBook"
+root_dir = os.path.dirname(os.path.abspath(__file__))
 recipes_dir = os.path.join(root_dir, "recipes")
 output_file = os.path.join(root_dir, "index.html")
 site_title = "The Collins Family Cookbook"
@@ -31,8 +31,8 @@ def generate_index():
 
 <head>
   <title>{site_title}</title>
-  <link rel="stylesheet" type="text/css" href="style/index.css" title="index style" />
-  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="stylesheet" type="text/css" href="style/index.css" title="index style"/>
+  <link rel="icon" type="image/png" href="images/favicon.png"/>
 </head>
 
 <body>
@@ -75,7 +75,7 @@ def generate_index():
             html += f"""        <li><a href="{r['url']}">{r['title']}</a></li>\n"""
 
         html += """      </ul>
-      <br />
+      <br/>
     </li>\n"""
 
     html += """  </ul>
